@@ -9,7 +9,7 @@
   <a href="https://ismail-portfolio-dusky-rho.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/ismailibnesyed"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ismailibnesyed@gmail.com"><img src="https://img.shields.io/badge/Gmail-b91c1c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://drive.google.com/file/d/1fboPoJ22GbKrKC-hnqFhcn52x2F4Di9l/view?usp=sharing"><img src="https://img.shields.io/badge/Download_Resume-ef4444?style=for-the-badge&logo=readme&logoColor=white" alt="Download Resume" /></a>
+  <a href="https://drive.google.com/file/d/11ZqR04BTfOpjMHVAd0JHBkZwElPEEbWG/view?usp=drive_link"><img src="https://img.shields.io/badge/Download_Resume-ef4444?style=for-the-badge&logo=readme&logoColor=white" alt="Download Resume" /></a>
   <a href="https://drive.google.com/drive/folders/121Z1PnNkBKsIZS4kUpNZLjIagiN1ExiP"><img src="https://img.shields.io/badge/Experience-22c55e?style=for-the-badge&logo=googledrive&logoColor=white" alt="Experience" /></a>
 </p>
 
